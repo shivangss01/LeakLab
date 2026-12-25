@@ -1,0 +1,751 @@
+ticket_id,reported_topic,failed_logins,connection_drops,resolved_by,queue,channel
+T0001,Wi-Fi,2,4,Accounts,Billing,Chat
+T0002,Payment issue,3,1,Accounts,Billing,Phone
+T0003,Sign in,0,6,Accounts,Billing,Portal
+T0004,Sign in,4,2,Identity,Access,Portal
+T0005,Sign in,3,2,Network,Connectivity,Chat
+T0006,Wi-Fi,0,4,Network,Connectivity,Portal
+T0007,Wi-Fi,0,4,Accounts,Billing,Phone
+T0008,Wi-Fi,3,0,Accounts,Billing,Chat
+T0009,Payment issue,3,0,Accounts,Billing,Chat
+T0010,Sign in,7,3,Identity,Access,Portal
+T0011,Payment issue,7,4,Accounts,Billing,Chat
+T0012,Wi-Fi,1,5,Network,Connectivity,Phone
+T0013,Payment issue,2,4,Identity,Access,Chat
+T0014,Payment issue,4,2,Accounts,Billing,Portal
+T0015,Sign in,3,3,Identity,Access,Portal
+T0016,Wi-Fi,3,9,Network,Connectivity,Phone
+T0017,Wi-Fi,1,4,Network,Connectivity,Portal
+T0018,Sign in,3,2,Accounts,Billing,Phone
+T0019,Wi-Fi,6,1,Identity,Access,Portal
+T0020,Payment issue,1,1,Accounts,Billing,Chat
+T0021,Sign in,0,2,Identity,Access,Chat
+T0022,Wi-Fi,1,3,Network,Connectivity,Portal
+T0023,Payment issue,0,4,Identity,Access,Chat
+T0024,Payment issue,4,2,Accounts,Billing,Portal
+T0025,Payment issue,1,7,Network,Connectivity,Phone
+T0026,Wi-Fi,3,4,Identity,Connectivity,Portal
+T0027,Wi-Fi,3,1,Accounts,Billing,Chat
+T0028,Payment issue,2,0,Accounts,Billing,Portal
+T0029,Sign in,4,2,Identity,Access,Phone
+T0030,Sign in,6,1,Identity,Access,Portal
+T0031,Sign in,3,2,Identity,Access,Phone
+T0032,Sign in,6,5,Accounts,Access,Phone
+T0033,Payment issue,3,0,Accounts,Billing,Portal
+T0034,Sign in,5,1,Identity,Access,Portal
+T0035,Sign in,5,6,Identity,Access,Chat
+T0036,Sign in,2,4,Identity,Access,Phone
+T0037,Payment issue,3,0,Accounts,Billing,Phone
+T0038,Wi-Fi,4,6,Network,Connectivity,Phone
+T0039,Payment issue,2,0,Accounts,Billing,Chat
+T0040,Payment issue,2,5,Identity,Connectivity,Chat
+T0041,Wi-Fi,2,4,Network,Connectivity,Phone
+T0042,Wi-Fi,0,1,Network,Connectivity,Chat
+T0043,Sign in,3,0,Identity,Access,Portal
+T0044,Sign in,4,2,Identity,Access,Portal
+T0045,Sign in,3,1,Identity,Access,Phone
+T0046,Payment issue,2,0,Accounts,Billing,Portal
+T0047,Payment issue,0,3,Network,Connectivity,Chat
+T0048,Wi-Fi,3,5,Network,Connectivity,Portal
+T0049,Payment issue,2,6,Identity,Access,Chat
+T0050,Sign in,3,1,Identity,Access,Portal
+T0051,Payment issue,1,3,Accounts,Billing,Portal
+T0052,Payment issue,1,1,Accounts,Billing,Phone
+T0053,Payment issue,1,5,Accounts,Billing,Chat
+T0054,Payment issue,2,3,Identity,Billing,Phone
+T0055,Wi-Fi,1,3,Network,Connectivity,Phone
+T0056,Sign in,0,3,Accounts,Billing,Phone
+T0057,Wi-Fi,3,2,Network,Connectivity,Phone
+T0058,Wi-Fi,1,3,Network,Connectivity,Portal
+T0059,Payment issue,2,3,Accounts,Billing,Phone
+T0060,Payment issue,5,5,Identity,Access,Phone
+T0061,Wi-Fi,6,0,Identity,Access,Chat
+T0062,Wi-Fi,2,3,Network,Connectivity,Portal
+T0063,Sign in,3,4,Identity,Access,Chat
+T0064,Payment issue,0,0,Accounts,Billing,Phone
+T0065,Wi-Fi,5,2,Identity,Access,Phone
+T0066,Payment issue,7,4,Network,Connectivity,Chat
+T0067,Sign in,6,3,Identity,Access,Phone
+T0068,Payment issue,2,3,Accounts,Billing,Portal
+T0069,Sign in,6,1,Identity,Access,Portal
+T0070,Sign in,1,3,Accounts,Billing,Portal
+T0071,Wi-Fi,1,4,Network,Connectivity,Phone
+T0072,Wi-Fi,5,0,Accounts,Billing,Chat
+T0073,Sign in,4,1,Identity,Access,Chat
+T0074,Payment issue,2,0,Accounts,Billing,Phone
+T0075,Wi-Fi,0,5,Network,Connectivity,Phone
+T0076,Wi-Fi,0,0,Accounts,Billing,Chat
+T0077,Payment issue,3,6,Network,Connectivity,Phone
+T0078,Payment issue,6,3,Accounts,Billing,Chat
+T0079,Sign in,4,6,Network,Connectivity,Chat
+T0080,Payment issue,1,0,Accounts,Billing,Portal
+T0081,Sign in,5,7,Identity,Access,Phone
+T0082,Wi-Fi,4,3,Network,Connectivity,Portal
+T0083,Payment issue,2,1,Accounts,Billing,Portal
+T0084,Wi-Fi,1,4,Identity,Connectivity,Phone
+T0085,Wi-Fi,1,0,Accounts,Billing,Portal
+T0086,Payment issue,0,1,Accounts,Billing,Chat
+T0087,Sign in,5,3,Identity,Access,Phone
+T0088,Sign in,3,0,Identity,Access,Portal
+T0089,Sign in,4,4,Accounts,Billing,Chat
+T0090,Payment issue,3,0,Accounts,Billing,Phone
+T0091,Payment issue,3,2,Identity,Access,Portal
+T0092,Payment issue,0,5,Network,Connectivity,Chat
+T0093,Payment issue,3,0,Accounts,Billing,Portal
+T0094,Payment issue,0,5,Network,Connectivity,Chat
+T0095,Payment issue,1,3,Accounts,Billing,Phone
+T0096,Sign in,6,0,Identity,Access,Portal
+T0097,Wi-Fi,2,7,Network,Connectivity,Phone
+T0098,Wi-Fi,3,2,Network,Connectivity,Chat
+T0099,Sign in,3,3,Identity,Access,Chat
+T0100,Wi-Fi,3,4,Network,Connectivity,Phone
+T0101,Wi-Fi,1,4,Network,Connectivity,Chat
+T0102,Payment issue,3,4,Accounts,Billing,Portal
+T0103,Payment issue,3,1,Accounts,Billing,Phone
+T0104,Sign in,5,0,Identity,Access,Phone
+T0105,Wi-Fi,1,4,Network,Connectivity,Phone
+T0106,Payment issue,4,4,Accounts,Billing,Phone
+T0107,Sign in,4,1,Identity,Access,Portal
+T0108,Payment issue,3,2,Accounts,Billing,Phone
+T0109,Wi-Fi,3,1,Accounts,Billing,Phone
+T0110,Payment issue,6,2,Identity,Access,Portal
+T0111,Wi-Fi,2,4,Network,Connectivity,Portal
+T0112,Wi-Fi,7,4,Identity,Access,Phone
+T0113,Payment issue,0,3,Accounts,Billing,Portal
+T0114,Wi-Fi,4,8,Identity,Access,Chat
+T0115,Sign in,2,0,Network,Connectivity,Chat
+T0116,Sign in,4,0,Identity,Access,Portal
+T0117,Payment issue,0,2,Accounts,Billing,Phone
+T0118,Payment issue,1,4,Accounts,Billing,Phone
+T0119,Sign in,4,0,Identity,Access,Phone
+T0120,Wi-Fi,0,1,Network,Connectivity,Chat
+T0121,Sign in,3,3,Identity,Access,Portal
+T0122,Wi-Fi,0,4,Network,Connectivity,Portal
+T0123,Sign in,6,2,Identity,Access,Phone
+T0124,Wi-Fi,3,4,Network,Connectivity,Portal
+T0125,Payment issue,1,1,Identity,Billing,Phone
+T0126,Wi-Fi,2,4,Network,Connectivity,Phone
+T0127,Payment issue,0,4,Network,Connectivity,Chat
+T0128,Payment issue,2,0,Accounts,Billing,Portal
+T0129,Wi-Fi,2,3,Identity,Access,Phone
+T0130,Payment issue,2,0,Accounts,Billing,Phone
+T0131,Sign in,1,0,Network,Billing,Chat
+T0132,Payment issue,2,3,Accounts,Billing,Portal
+T0133,Wi-Fi,2,3,Network,Connectivity,Phone
+T0134,Wi-Fi,0,3,Network,Connectivity,Portal
+T0135,Wi-Fi,2,3,Network,Connectivity,Chat
+T0136,Payment issue,3,0,Accounts,Billing,Phone
+T0137,Payment issue,3,0,Accounts,Billing,Portal
+T0138,Wi-Fi,0,4,Network,Connectivity,Chat
+T0139,Wi-Fi,1,6,Network,Connectivity,Portal
+T0140,Payment issue,2,0,Accounts,Billing,Chat
+T0141,Wi-Fi,3,3,Identity,Access,Phone
+T0142,Wi-Fi,3,6,Network,Connectivity,Chat
+T0143,Sign in,3,5,Network,Connectivity,Chat
+T0144,Wi-Fi,4,2,Network,Connectivity,Portal
+T0145,Wi-Fi,5,5,Network,Connectivity,Portal
+T0146,Sign in,3,4,Network,Connectivity,Portal
+T0147,Wi-Fi,3,6,Network,Connectivity,Phone
+T0148,Payment issue,3,3,Identity,Access,Chat
+T0149,Payment issue,0,6,Network,Connectivity,Chat
+T0150,Wi-Fi,2,0,Identity,Access,Phone
+T0151,Payment issue,0,3,Accounts,Billing,Chat
+T0152,Payment issue,0,5,Network,Connectivity,Chat
+T0153,Payment issue,4,2,Accounts,Billing,Phone
+T0154,Payment issue,0,2,Accounts,Billing,Portal
+T0155,Payment issue,1,3,Network,Connectivity,Chat
+T0156,Payment issue,3,1,Accounts,Billing,Chat
+T0157,Wi-Fi,2,5,Network,Connectivity,Phone
+T0158,Sign in,5,5,Identity,Access,Phone
+T0159,Payment issue,0,3,Accounts,Billing,Chat
+T0160,Payment issue,2,2,Accounts,Billing,Phone
+T0161,Sign in,1,0,Identity,Access,Chat
+T0162,Sign in,2,2,Network,Connectivity,Phone
+T0163,Wi-Fi,5,8,Network,Connectivity,Chat
+T0164,Sign in,7,2,Network,Access,Portal
+T0165,Sign in,3,2,Identity,Access,Phone
+T0166,Wi-Fi,2,5,Network,Connectivity,Chat
+T0167,Sign in,5,3,Identity,Access,Portal
+T0168,Sign in,5,0,Identity,Access,Chat
+T0169,Payment issue,4,2,Accounts,Billing,Chat
+T0170,Sign in,2,0,Accounts,Billing,Phone
+T0171,Sign in,4,5,Identity,Access,Chat
+T0172,Sign in,0,4,Network,Connectivity,Phone
+T0173,Payment issue,2,2,Accounts,Billing,Phone
+T0174,Wi-Fi,3,7,Network,Connectivity,Phone
+T0175,Payment issue,4,3,Accounts,Billing,Phone
+T0176,Sign in,3,1,Accounts,Billing,Chat
+T0177,Wi-Fi,0,1,Accounts,Billing,Portal
+T0178,Sign in,0,0,Accounts,Billing,Chat
+T0179,Payment issue,3,3,Identity,Access,Phone
+T0180,Sign in,4,3,Network,Connectivity,Chat
+T0181,Payment issue,1,1,Accounts,Billing,Portal
+T0182,Payment issue,4,2,Accounts,Billing,Portal
+T0183,Sign in,3,2,Identity,Access,Phone
+T0184,Sign in,4,6,Identity,Access,Phone
+T0185,Wi-Fi,2,6,Network,Connectivity,Phone
+T0186,Wi-Fi,2,4,Network,Connectivity,Portal
+T0187,Payment issue,1,3,Accounts,Billing,Phone
+T0188,Wi-Fi,4,2,Network,Connectivity,Phone
+T0189,Payment issue,0,0,Accounts,Billing,Chat
+T0190,Sign in,3,3,Identity,Access,Chat
+T0191,Wi-Fi,1,3,Network,Connectivity,Phone
+T0192,Payment issue,2,5,Network,Connectivity,Chat
+T0193,Payment issue,3,3,Accounts,Billing,Portal
+T0194,Payment issue,2,0,Accounts,Billing,Phone
+T0195,Wi-Fi,0,5,Accounts,Connectivity,Portal
+T0196,Wi-Fi,1,0,Accounts,Billing,Chat
+T0197,Sign in,0,2,Accounts,Billing,Chat
+T0198,Payment issue,0,0,Network,Connectivity,Chat
+T0199,Payment issue,1,4,Accounts,Billing,Portal
+T0200,Wi-Fi,1,4,Network,Connectivity,Phone
+T0201,Sign in,2,0,Identity,Access,Portal
+T0202,Wi-Fi,2,5,Network,Connectivity,Portal
+T0203,Wi-Fi,3,3,Network,Connectivity,Portal
+T0204,Sign in,7,2,Identity,Access,Chat
+T0205,Payment issue,2,2,Accounts,Billing,Portal
+T0206,Sign in,5,1,Identity,Access,Phone
+T0207,Payment issue,5,3,Accounts,Billing,Phone
+T0208,Sign in,4,3,Identity,Access,Phone
+T0209,Wi-Fi,4,3,Accounts,Billing,Portal
+T0210,Payment issue,3,2,Accounts,Billing,Chat
+T0211,Sign in,1,1,Identity,Access,Portal
+T0212,Sign in,0,3,Identity,Access,Chat
+T0213,Payment issue,1,4,Network,Connectivity,Phone
+T0214,Wi-Fi,2,4,Identity,Connectivity,Phone
+T0215,Sign in,1,2,Accounts,Billing,Phone
+T0216,Payment issue,5,2,Accounts,Billing,Portal
+T0217,Payment issue,5,2,Identity,Access,Phone
+T0218,Payment issue,2,1,Network,Connectivity,Chat
+T0219,Wi-Fi,1,6,Network,Connectivity,Phone
+T0220,Wi-Fi,2,6,Network,Connectivity,Portal
+T0221,Sign in,0,5,Identity,Access,Chat
+T0222,Wi-Fi,2,9,Network,Connectivity,Chat
+T0223,Payment issue,0,2,Identity,Access,Chat
+T0224,Payment issue,2,1,Accounts,Billing,Phone
+T0225,Wi-Fi,5,5,Network,Connectivity,Portal
+T0226,Sign in,2,2,Identity,Access,Portal
+T0227,Wi-Fi,2,2,Accounts,Billing,Phone
+T0228,Wi-Fi,5,10,Identity,Access,Chat
+T0229,Payment issue,5,2,Identity,Access,Phone
+T0230,Wi-Fi,2,5,Network,Connectivity,Portal
+T0231,Payment issue,3,3,Accounts,Billing,Phone
+T0232,Payment issue,0,2,Accounts,Billing,Phone
+T0233,Payment issue,2,2,Identity,Access,Phone
+T0234,Wi-Fi,0,3,Identity,Access,Chat
+T0235,Wi-Fi,4,6,Network,Connectivity,Phone
+T0236,Sign in,7,3,Identity,Access,Chat
+T0237,Payment issue,4,2,Accounts,Billing,Phone
+T0238,Sign in,4,4,Network,Connectivity,Phone
+T0239,Sign in,4,3,Identity,Access,Portal
+T0240,Payment issue,4,3,Accounts,Billing,Phone
+T0241,Sign in,0,1,Identity,Access,Portal
+T0242,Payment issue,2,5,Network,Connectivity,Phone
+T0243,Wi-Fi,3,5,Network,Connectivity,Portal
+T0244,Wi-Fi,2,0,Accounts,Billing,Portal
+T0245,Payment issue,4,5,Network,Billing,Chat
+T0246,Payment issue,0,0,Accounts,Billing,Phone
+T0247,Wi-Fi,4,1,Network,Connectivity,Chat
+T0248,Sign in,4,0,Identity,Access,Phone
+T0249,Wi-Fi,6,6,Network,Connectivity,Chat
+T0250,Wi-Fi,5,4,Network,Connectivity,Phone
+T0251,Wi-Fi,3,3,Network,Connectivity,Phone
+T0252,Wi-Fi,1,4,Network,Connectivity,Phone
+T0253,Payment issue,4,4,Identity,Access,Chat
+T0254,Payment issue,0,1,Accounts,Billing,Chat
+T0255,Sign in,4,2,Identity,Access,Portal
+T0256,Wi-Fi,3,1,Network,Connectivity,Phone
+T0257,Wi-Fi,3,0,Identity,Access,Portal
+T0258,Sign in,0,0,Accounts,Billing,Phone
+T0259,Wi-Fi,4,2,Network,Connectivity,Chat
+T0260,Wi-Fi,0,6,Accounts,Billing,Chat
+T0261,Payment issue,3,3,Network,Connectivity,Phone
+T0262,Sign in,3,1,Identity,Access,Phone
+T0263,Wi-Fi,2,2,Network,Connectivity,Phone
+T0264,Sign in,1,2,Accounts,Billing,Portal
+T0265,Wi-Fi,3,4,Network,Connectivity,Chat
+T0266,Wi-Fi,2,6,Network,Connectivity,Chat
+T0267,Payment issue,3,0,Accounts,Billing,Chat
+T0268,Wi-Fi,4,5,Network,Connectivity,Portal
+T0269,Payment issue,1,0,Accounts,Billing,Phone
+T0270,Sign in,5,3,Identity,Access,Phone
+T0271,Payment issue,1,1,Accounts,Billing,Portal
+T0272,Wi-Fi,2,6,Network,Connectivity,Phone
+T0273,Wi-Fi,3,4,Network,Connectivity,Portal
+T0274,Wi-Fi,2,4,Network,Connectivity,Portal
+T0275,Payment issue,1,2,Accounts,Billing,Phone
+T0276,Wi-Fi,1,7,Network,Connectivity,Portal
+T0277,Sign in,5,2,Identity,Access,Portal
+T0278,Payment issue,3,5,Accounts,Billing,Chat
+T0279,Sign in,4,0,Identity,Access,Chat
+T0280,Payment issue,2,2,Accounts,Billing,Portal
+T0281,Wi-Fi,1,3,Network,Connectivity,Phone
+T0282,Sign in,5,8,Network,Connectivity,Chat
+T0283,Payment issue,4,2,Accounts,Billing,Portal
+T0284,Payment issue,4,4,Network,Connectivity,Chat
+T0285,Payment issue,4,4,Accounts,Billing,Phone
+T0286,Sign in,3,1,Identity,Access,Phone
+T0287,Payment issue,0,1,Accounts,Billing,Phone
+T0288,Sign in,3,5,Identity,Access,Portal
+T0289,Payment issue,4,2,Identity,Access,Phone
+T0290,Sign in,4,2,Identity,Access,Portal
+T0291,Payment issue,4,2,Accounts,Billing,Phone
+T0292,Sign in,4,0,Identity,Access,Portal
+T0293,Wi-Fi,3,3,Network,Connectivity,Portal
+T0294,Payment issue,1,2,Identity,Billing,Portal
+T0295,Payment issue,2,3,Accounts,Billing,Portal
+T0296,Payment issue,0,0,Accounts,Billing,Chat
+T0297,Wi-Fi,1,0,Accounts,Billing,Phone
+T0298,Payment issue,3,1,Accounts,Billing,Chat
+T0299,Payment issue,4,2,Accounts,Billing,Phone
+T0300,Payment issue,2,2,Accounts,Billing,Portal
+T0301,Sign in,7,3,Identity,Access,Chat
+T0302,Payment issue,6,3,Identity,Access,Phone
+T0303,Payment issue,2,3,Network,Connectivity,Chat
+T0304,Payment issue,0,2,Accounts,Billing,Phone
+T0305,Payment issue,3,5,Accounts,Billing,Chat
+T0306,Payment issue,3,0,Accounts,Billing,Chat
+T0307,Wi-Fi,4,1,Identity,Access,Portal
+T0308,Wi-Fi,4,3,Accounts,Billing,Phone
+T0309,Sign in,6,1,Identity,Access,Chat
+T0310,Payment issue,2,2,Network,Connectivity,Chat
+T0311,Wi-Fi,3,6,Accounts,Billing,Chat
+T0312,Sign in,7,2,Identity,Access,Chat
+T0313,Sign in,7,2,Identity,Access,Chat
+T0314,Wi-Fi,1,3,Network,Connectivity,Phone
+T0315,Payment issue,4,2,Accounts,Billing,Portal
+T0316,Payment issue,1,3,Accounts,Billing,Phone
+T0317,Sign in,5,1,Identity,Access,Phone
+T0318,Wi-Fi,3,2,Accounts,Billing,Chat
+T0319,Payment issue,0,4,Accounts,Billing,Phone
+T0320,Sign in,3,0,Identity,Access,Portal
+T0321,Payment issue,2,5,Accounts,Billing,Phone
+T0322,Wi-Fi,3,4,Network,Connectivity,Portal
+T0323,Sign in,0,4,Network,Connectivity,Portal
+T0324,Wi-Fi,1,1,Network,Billing,Chat
+T0325,Wi-Fi,3,0,Accounts,Billing,Chat
+T0326,Wi-Fi,3,3,Accounts,Billing,Portal
+T0327,Sign in,5,1,Identity,Access,Portal
+T0328,Wi-Fi,0,1,Network,Connectivity,Chat
+T0329,Sign in,4,3,Identity,Access,Portal
+T0330,Sign in,6,3,Identity,Access,Chat
+T0331,Sign in,4,0,Identity,Access,Phone
+T0332,Wi-Fi,4,8,Network,Connectivity,Chat
+T0333,Payment issue,2,4,Accounts,Billing,Chat
+T0334,Sign in,0,0,Identity,Access,Chat
+T0335,Payment issue,1,1,Accounts,Billing,Phone
+T0336,Sign in,1,3,Network,Connectivity,Portal
+T0337,Sign in,1,4,Network,Connectivity,Portal
+T0338,Payment issue,2,4,Accounts,Billing,Chat
+T0339,Payment issue,2,1,Accounts,Billing,Portal
+T0340,Sign in,4,0,Identity,Access,Portal
+T0341,Payment issue,3,5,Accounts,Billing,Portal
+T0342,Wi-Fi,4,2,Accounts,Billing,Chat
+T0343,Sign in,5,2,Identity,Access,Portal
+T0344,Payment issue,2,5,Accounts,Billing,Portal
+T0345,Wi-Fi,3,1,Identity,Access,Chat
+T0346,Sign in,2,0,Identity,Access,Portal
+T0347,Payment issue,5,3,Accounts,Billing,Portal
+T0348,Wi-Fi,2,3,Identity,Access,Chat
+T0349,Wi-Fi,1,3,Identity,Access,Phone
+T0350,Wi-Fi,1,7,Network,Connectivity,Chat
+T0351,Payment issue,5,3,Accounts,Billing,Phone
+T0352,Payment issue,0,3,Accounts,Billing,Portal
+T0353,Payment issue,0,8,Network,Connectivity,Chat
+T0354,Wi-Fi,3,2,Identity,Access,Portal
+T0355,Payment issue,4,5,Network,Connectivity,Chat
+T0356,Wi-Fi,2,5,Network,Connectivity,Phone
+T0357,Sign in,4,2,Identity,Access,Chat
+T0358,Payment issue,3,3,Accounts,Billing,Phone
+T0359,Wi-Fi,0,2,Accounts,Billing,Portal
+T0360,Sign in,6,1,Identity,Access,Portal
+T0361,Wi-Fi,8,0,Identity,Access,Chat
+T0362,Sign in,0,8,Accounts,Billing,Chat
+T0363,Sign in,4,1,Identity,Access,Phone
+T0364,Sign in,4,6,Identity,Access,Chat
+T0365,Wi-Fi,4,4,Accounts,Billing,Chat
+T0366,Payment issue,3,1,Accounts,Billing,Portal
+T0367,Sign in,4,1,Identity,Access,Portal
+T0368,Wi-Fi,1,7,Network,Connectivity,Phone
+T0369,Sign in,4,2,Identity,Access,Chat
+T0370,Sign in,1,2,Accounts,Billing,Phone
+T0371,Wi-Fi,2,6,Network,Connectivity,Phone
+T0372,Sign in,4,5,Identity,Access,Phone
+T0373,Wi-Fi,3,3,Network,Connectivity,Chat
+T0374,Wi-Fi,1,7,Network,Connectivity,Phone
+T0375,Payment issue,0,1,Accounts,Billing,Portal
+T0376,Payment issue,3,6,Accounts,Billing,Portal
+T0377,Sign in,5,5,Network,Connectivity,Chat
+T0378,Wi-Fi,5,6,Network,Connectivity,Portal
+T0379,Payment issue,3,2,Identity,Access,Phone
+T0380,Sign in,4,5,Network,Connectivity,Chat
+T0381,Payment issue,3,5,Network,Connectivity,Phone
+T0382,Payment issue,2,2,Network,Connectivity,Phone
+T0383,Payment issue,3,3,Accounts,Billing,Portal
+T0384,Payment issue,3,6,Network,Connectivity,Chat
+T0385,Payment issue,2,1,Accounts,Billing,Phone
+T0386,Sign in,6,3,Identity,Access,Portal
+T0387,Wi-Fi,0,3,Accounts,Billing,Chat
+T0388,Payment issue,2,1,Accounts,Billing,Phone
+T0389,Payment issue,0,6,Network,Connectivity,Chat
+T0390,Sign in,4,1,Identity,Access,Portal
+T0391,Payment issue,4,2,Network,Billing,Portal
+T0392,Payment issue,0,0,Accounts,Billing,Chat
+T0393,Wi-Fi,4,5,Identity,Access,Phone
+T0394,Payment issue,3,1,Accounts,Billing,Phone
+T0395,Sign in,5,2,Identity,Access,Phone
+T0396,Payment issue,3,2,Accounts,Billing,Portal
+T0397,Sign in,3,1,Identity,Access,Phone
+T0398,Sign in,1,4,Identity,Connectivity,Portal
+T0399,Wi-Fi,5,3,Identity,Access,Chat
+T0400,Sign in,1,4,Accounts,Billing,Phone
+T0401,Wi-Fi,3,6,Network,Connectivity,Portal
+T0402,Wi-Fi,4,2,Identity,Access,Chat
+T0403,Wi-Fi,0,1,Accounts,Billing,Phone
+T0404,Payment issue,0,4,Network,Connectivity,Chat
+T0405,Sign in,3,0,Identity,Access,Portal
+T0406,Wi-Fi,2,0,Identity,Access,Chat
+T0407,Sign in,2,5,Identity,Access,Chat
+T0408,Payment issue,1,1,Accounts,Billing,Phone
+T0409,Wi-Fi,3,4,Network,Connectivity,Portal
+T0410,Payment issue,2,1,Accounts,Billing,Chat
+T0411,Payment issue,2,1,Accounts,Billing,Portal
+T0412,Wi-Fi,1,3,Identity,Billing,Chat
+T0413,Wi-Fi,4,2,Identity,Access,Chat
+T0414,Payment issue,1,2,Accounts,Billing,Phone
+T0415,Sign in,4,1,Identity,Access,Phone
+T0416,Sign in,3,0,Identity,Access,Phone
+T0417,Wi-Fi,5,4,Network,Connectivity,Portal
+T0418,Wi-Fi,3,3,Network,Connectivity,Portal
+T0419,Sign in,3,2,Identity,Access,Phone
+T0420,Wi-Fi,1,2,Network,Connectivity,Chat
+T0421,Payment issue,3,3,Accounts,Billing,Phone
+T0422,Sign in,4,1,Identity,Access,Phone
+T0423,Sign in,3,0,Accounts,Billing,Chat
+T0424,Sign in,4,0,Accounts,Billing,Chat
+T0425,Wi-Fi,3,2,Network,Connectivity,Portal
+T0426,Payment issue,3,5,Accounts,Billing,Portal
+T0427,Wi-Fi,2,2,Network,Connectivity,Phone
+T0428,Payment issue,2,5,Accounts,Billing,Phone
+T0429,Wi-Fi,1,3,Network,Connectivity,Portal
+T0430,Sign in,5,2,Identity,Access,Phone
+T0431,Payment issue,2,1,Accounts,Billing,Portal
+T0432,Wi-Fi,4,2,Network,Connectivity,Phone
+T0433,Wi-Fi,4,2,Identity,Access,Portal
+T0434,Wi-Fi,3,4,Network,Connectivity,Portal
+T0435,Sign in,0,4,Identity,Access,Chat
+T0436,Wi-Fi,3,0,Network,Connectivity,Chat
+T0437,Wi-Fi,4,4,Identity,Connectivity,Chat
+T0438,Payment issue,2,0,Accounts,Billing,Portal
+T0439,Sign in,4,2,Identity,Access,Phone
+T0440,Payment issue,0,1,Accounts,Billing,Chat
+T0441,Sign in,6,3,Identity,Access,Phone
+T0442,Payment issue,4,3,Accounts,Billing,Portal
+T0443,Wi-Fi,0,5,Accounts,Billing,Chat
+T0444,Wi-Fi,0,4,Network,Connectivity,Portal
+T0445,Sign in,3,8,Network,Connectivity,Phone
+T0446,Wi-Fi,3,7,Accounts,Connectivity,Portal
+T0447,Wi-Fi,2,1,Network,Connectivity,Phone
+T0448,Payment issue,3,2,Accounts,Billing,Portal
+T0449,Sign in,0,0,Identity,Access,Chat
+T0450,Wi-Fi,2,3,Network,Connectivity,Phone
+T0451,Sign in,2,4,Accounts,Billing,Phone
+T0452,Wi-Fi,7,2,Identity,Access,Portal
+T0453,Payment issue,2,4,Accounts,Billing,Phone
+T0454,Wi-Fi,2,5,Identity,Connectivity,Portal
+T0455,Wi-Fi,3,3,Network,Connectivity,Portal
+T0456,Wi-Fi,2,0,Identity,Access,Chat
+T0457,Wi-Fi,3,4,Network,Connectivity,Phone
+T0458,Wi-Fi,1,3,Accounts,Billing,Phone
+T0459,Sign in,5,0,Identity,Access,Phone
+T0460,Sign in,2,4,Identity,Access,Portal
+T0461,Payment issue,2,3,Accounts,Billing,Portal
+T0462,Wi-Fi,3,3,Network,Connectivity,Phone
+T0463,Wi-Fi,4,2,Identity,Access,Chat
+T0464,Wi-Fi,3,6,Network,Connectivity,Portal
+T0465,Sign in,0,1,Network,Access,Chat
+T0466,Wi-Fi,1,2,Accounts,Billing,Phone
+T0467,Sign in,5,5,Network,Connectivity,Chat
+T0468,Payment issue,3,4,Network,Connectivity,Chat
+T0469,Sign in,4,5,Network,Connectivity,Chat
+T0470,Sign in,4,0,Identity,Access,Phone
+T0471,Wi-Fi,5,0,Identity,Access,Phone
+T0472,Sign in,4,2,Identity,Access,Phone
+T0473,Sign in,4,0,Identity,Access,Phone
+T0474,Sign in,5,2,Identity,Access,Chat
+T0475,Sign in,7,4,Identity,Access,Phone
+T0476,Payment issue,2,0,Accounts,Billing,Phone
+T0477,Sign in,2,5,Identity,Access,Phone
+T0478,Wi-Fi,2,4,Network,Connectivity,Phone
+T0479,Sign in,2,4,Accounts,Billing,Chat
+T0480,Sign in,1,4,Accounts,Connectivity,Chat
+T0481,Payment issue,0,0,Accounts,Billing,Chat
+T0482,Wi-Fi,3,4,Network,Connectivity,Phone
+T0483,Sign in,3,2,Identity,Access,Portal
+T0484,Payment issue,5,5,Network,Connectivity,Portal
+T0485,Wi-Fi,2,5,Network,Connectivity,Portal
+T0486,Sign in,3,3,Network,Billing,Phone
+T0487,Sign in,3,3,Identity,Access,Portal
+T0488,Sign in,1,0,Identity,Access,Chat
+T0489,Payment issue,2,4,Accounts,Billing,Portal
+T0490,Wi-Fi,1,0,Accounts,Billing,Chat
+T0491,Wi-Fi,3,2,Network,Connectivity,Chat
+T0492,Sign in,0,1,Identity,Access,Portal
+T0493,Sign in,4,3,Identity,Access,Portal
+T0494,Payment issue,3,3,Accounts,Billing,Portal
+T0495,Wi-Fi,1,5,Network,Connectivity,Chat
+T0496,Wi-Fi,2,1,Network,Connectivity,Phone
+T0497,Payment issue,4,0,Identity,Access,Chat
+T0498,Sign in,4,4,Identity,Access,Chat
+T0499,Wi-Fi,3,8,Network,Connectivity,Portal
+T0500,Payment issue,0,2,Accounts,Billing,Portal
+T0501,Payment issue,0,5,Network,Connectivity,Portal
+T0502,Payment issue,0,2,Accounts,Billing,Phone
+T0503,Sign in,8,5,Identity,Access,Chat
+T0504,Wi-Fi,0,3,Network,Connectivity,Portal
+T0505,Wi-Fi,5,3,Network,Connectivity,Chat
+T0506,Sign in,3,3,Network,Connectivity,Chat
+T0507,Wi-Fi,4,5,Network,Connectivity,Chat
+T0508,Wi-Fi,3,2,Identity,Access,Chat
+T0509,Sign in,4,1,Identity,Access,Portal
+T0510,Payment issue,2,1,Network,Connectivity,Chat
+T0511,Payment issue,4,4,Accounts,Billing,Chat
+T0512,Sign in,5,2,Identity,Access,Portal
+T0513,Sign in,3,4,Identity,Access,Chat
+T0514,Sign in,4,4,Identity,Access,Portal
+T0515,Sign in,6,1,Identity,Access,Phone
+T0516,Sign in,4,7,Network,Connectivity,Chat
+T0517,Wi-Fi,4,5,Network,Billing,Chat
+T0518,Wi-Fi,0,6,Network,Connectivity,Portal
+T0519,Sign in,3,3,Identity,Access,Phone
+T0520,Payment issue,5,4,Accounts,Billing,Phone
+T0521,Payment issue,4,4,Accounts,Billing,Chat
+T0522,Wi-Fi,4,1,Network,Connectivity,Phone
+T0523,Wi-Fi,0,6,Network,Connectivity,Portal
+T0524,Payment issue,1,4,Network,Connectivity,Phone
+T0525,Sign in,0,0,Accounts,Billing,Phone
+T0526,Payment issue,0,0,Accounts,Billing,Portal
+T0527,Sign in,4,5,Identity,Access,Phone
+T0528,Wi-Fi,1,3,Network,Connectivity,Portal
+T0529,Wi-Fi,0,3,Network,Connectivity,Chat
+T0530,Payment issue,0,4,Accounts,Billing,Portal
+T0531,Wi-Fi,1,3,Network,Connectivity,Portal
+T0532,Payment issue,1,0,Accounts,Billing,Phone
+T0533,Payment issue,1,2,Accounts,Billing,Portal
+T0534,Payment issue,2,1,Accounts,Billing,Phone
+T0535,Sign in,2,2,Identity,Access,Phone
+T0536,Payment issue,0,1,Network,Connectivity,Chat
+T0537,Wi-Fi,5,2,Network,Connectivity,Phone
+T0538,Wi-Fi,4,5,Network,Connectivity,Phone
+T0539,Sign in,6,5,Identity,Access,Phone
+T0540,Sign in,3,0,Identity,Access,Portal
+T0541,Wi-Fi,4,6,Accounts,Billing,Chat
+T0542,Payment issue,3,3,Accounts,Billing,Chat
+T0543,Sign in,8,1,Identity,Access,Chat
+T0544,Payment issue,4,4,Network,Billing,Portal
+T0545,Wi-Fi,2,8,Network,Connectivity,Chat
+T0546,Payment issue,3,4,Identity,Access,Chat
+T0547,Payment issue,4,1,Identity,Access,Chat
+T0548,Wi-Fi,4,0,Identity,Access,Chat
+T0549,Payment issue,1,3,Accounts,Billing,Portal
+T0550,Payment issue,5,3,Accounts,Billing,Portal
+T0551,Sign in,0,3,Accounts,Billing,Portal
+T0552,Sign in,4,5,Network,Connectivity,Phone
+T0553,Sign in,4,0,Identity,Access,Portal
+T0554,Wi-Fi,3,3,Accounts,Billing,Chat
+T0555,Sign in,7,0,Identity,Access,Chat
+T0556,Payment issue,3,1,Accounts,Billing,Portal
+T0557,Sign in,3,0,Identity,Access,Phone
+T0558,Payment issue,2,8,Network,Connectivity,Portal
+T0559,Sign in,5,6,Network,Connectivity,Phone
+T0560,Wi-Fi,4,2,Identity,Access,Portal
+T0561,Payment issue,1,3,Accounts,Billing,Portal
+T0562,Payment issue,1,0,Accounts,Billing,Chat
+T0563,Wi-Fi,5,8,Accounts,Billing,Chat
+T0564,Wi-Fi,2,2,Accounts,Billing,Chat
+T0565,Payment issue,1,4,Accounts,Billing,Chat
+T0566,Payment issue,3,6,Network,Connectivity,Chat
+T0567,Payment issue,3,2,Identity,Access,Phone
+T0568,Payment issue,1,0,Accounts,Billing,Chat
+T0569,Payment issue,5,1,Accounts,Billing,Portal
+T0570,Sign in,2,1,Accounts,Access,Phone
+T0571,Wi-Fi,1,1,Network,Connectivity,Phone
+T0572,Payment issue,3,2,Accounts,Billing,Portal
+T0573,Wi-Fi,2,3,Network,Connectivity,Phone
+T0574,Sign in,4,1,Identity,Access,Chat
+T0575,Payment issue,5,0,Identity,Access,Chat
+T0576,Sign in,2,0,Identity,Access,Chat
+T0577,Sign in,6,0,Accounts,Access,Chat
+T0578,Wi-Fi,0,3,Accounts,Billing,Chat
+T0579,Sign in,3,3,Accounts,Billing,Chat
+T0580,Sign in,4,2,Identity,Access,Portal
+T0581,Sign in,5,0,Identity,Access,Portal
+T0582,Wi-Fi,6,2,Accounts,Billing,Phone
+T0583,Payment issue,7,1,Network,Connectivity,Chat
+T0584,Wi-Fi,2,4,Network,Connectivity,Portal
+T0585,Payment issue,1,5,Accounts,Billing,Phone
+T0586,Wi-Fi,3,6,Network,Connectivity,Phone
+T0587,Sign in,5,3,Identity,Access,Portal
+T0588,Payment issue,4,2,Accounts,Billing,Portal
+T0589,Sign in,1,6,Accounts,Billing,Portal
+T0590,Wi-Fi,2,0,Network,Connectivity,Chat
+T0591,Wi-Fi,3,2,Network,Connectivity,Phone
+T0592,Payment issue,4,3,Accounts,Billing,Phone
+T0593,Wi-Fi,3,4,Network,Connectivity,Phone
+T0594,Wi-Fi,2,5,Network,Connectivity,Phone
+T0595,Sign in,6,2,Identity,Access,Portal
+T0596,Sign in,4,1,Identity,Access,Portal
+T0597,Payment issue,3,3,Accounts,Billing,Portal
+T0598,Sign in,3,0,Identity,Access,Phone
+T0599,Sign in,4,1,Identity,Access,Phone
+T0600,Payment issue,4,1,Identity,Access,Phone
+T0601,Sign in,9,3,Identity,Access,Phone
+T0602,Sign in,2,2,Accounts,Billing,Chat
+T0603,Wi-Fi,2,6,Network,Connectivity,Portal
+T0604,Wi-Fi,7,3,Identity,Access,Chat
+T0605,Wi-Fi,1,0,Accounts,Billing,Chat
+T0606,Payment issue,4,1,Accounts,Billing,Phone
+T0607,Payment issue,1,6,Accounts,Billing,Chat
+T0608,Sign in,5,2,Identity,Access,Chat
+T0609,Wi-Fi,2,4,Network,Connectivity,Portal
+T0610,Wi-Fi,1,5,Network,Connectivity,Portal
+T0611,Wi-Fi,6,2,Accounts,Billing,Chat
+T0612,Wi-Fi,4,2,Identity,Access,Phone
+T0613,Sign in,7,2,Identity,Access,Chat
+T0614,Wi-Fi,0,3,Identity,Billing,Phone
+T0615,Sign in,0,5,Accounts,Billing,Chat
+T0616,Sign in,6,2,Identity,Access,Portal
+T0617,Wi-Fi,2,5,Network,Connectivity,Phone
+T0618,Payment issue,5,1,Identity,Access,Chat
+T0619,Sign in,3,2,Identity,Access,Chat
+T0620,Sign in,3,3,Identity,Access,Chat
+T0621,Payment issue,4,6,Accounts,Billing,Chat
+T0622,Wi-Fi,3,5,Network,Connectivity,Phone
+T0623,Payment issue,3,2,Identity,Access,Phone
+T0624,Sign in,5,2,Identity,Access,Phone
+T0625,Payment issue,2,4,Network,Connectivity,Portal
+T0626,Wi-Fi,1,2,Accounts,Billing,Portal
+T0627,Sign in,3,5,Network,Connectivity,Chat
+T0628,Payment issue,3,0,Identity,Access,Chat
+T0629,Wi-Fi,0,6,Network,Connectivity,Chat
+T0630,Sign in,4,4,Accounts,Billing,Portal
+T0631,Sign in,3,2,Network,Access,Phone
+T0632,Wi-Fi,3,5,Network,Connectivity,Chat
+T0633,Payment issue,2,1,Accounts,Billing,Chat
+T0634,Wi-Fi,2,4,Network,Connectivity,Phone
+T0635,Payment issue,4,2,Accounts,Billing,Phone
+T0636,Sign in,8,0,Identity,Access,Chat
+T0637,Wi-Fi,4,3,Accounts,Access,Phone
+T0638,Wi-Fi,4,4,Network,Connectivity,Portal
+T0639,Wi-Fi,2,4,Network,Connectivity,Phone
+T0640,Payment issue,2,3,Identity,Access,Chat
+T0641,Sign in,4,1,Identity,Access,Portal
+T0642,Payment issue,8,0,Identity,Access,Chat
+T0643,Payment issue,3,1,Accounts,Billing,Chat
+T0644,Payment issue,0,1,Accounts,Billing,Portal
+T0645,Payment issue,0,0,Accounts,Billing,Chat
+T0646,Wi-Fi,3,2,Network,Connectivity,Portal
+T0647,Sign in,4,4,Identity,Access,Phone
+T0648,Payment issue,1,2,Accounts,Billing,Portal
+T0649,Sign in,5,0,Identity,Access,Phone
+T0650,Sign in,1,1,Identity,Access,Chat
+T0651,Wi-Fi,0,3,Network,Connectivity,Phone
+T0652,Sign in,5,3,Network,Connectivity,Chat
+T0653,Payment issue,2,1,Network,Access,Chat
+T0654,Payment issue,2,0,Identity,Access,Chat
+T0655,Payment issue,2,0,Accounts,Billing,Portal
+T0656,Sign in,3,4,Identity,Access,Phone
+T0657,Sign in,4,0,Identity,Access,Phone
+T0658,Payment issue,1,4,Accounts,Billing,Phone
+T0659,Wi-Fi,3,4,Network,Connectivity,Phone
+T0660,Wi-Fi,2,5,Network,Connectivity,Chat
+T0661,Sign in,0,2,Network,Connectivity,Chat
+T0662,Wi-Fi,0,7,Network,Connectivity,Chat
+T0663,Wi-Fi,0,5,Network,Connectivity,Chat
+T0664,Payment issue,3,2,Accounts,Billing,Chat
+T0665,Payment issue,3,3,Accounts,Billing,Chat
+T0666,Wi-Fi,6,5,Network,Connectivity,Chat
+T0667,Wi-Fi,2,4,Network,Connectivity,Chat
+T0668,Payment issue,0,1,Accounts,Billing,Phone
+T0669,Sign in,6,3,Identity,Access,Portal
+T0670,Payment issue,1,9,Accounts,Billing,Chat
+T0671,Payment issue,0,4,Network,Connectivity,Portal
+T0672,Wi-Fi,4,3,Network,Connectivity,Chat
+T0673,Wi-Fi,1,4,Network,Connectivity,Phone
+T0674,Payment issue,0,3,Network,Connectivity,Chat
+T0675,Sign in,3,3,Network,Connectivity,Phone
+T0676,Wi-Fi,2,6,Network,Connectivity,Phone
+T0677,Wi-Fi,1,3,Network,Connectivity,Chat
+T0678,Sign in,3,0,Identity,Access,Portal
+T0679,Sign in,2,1,Identity,Access,Chat
+T0680,Payment issue,2,5,Accounts,Billing,Portal
+T0681,Payment issue,4,4,Identity,Connectivity,Portal
+T0682,Wi-Fi,0,1,Network,Connectivity,Phone
+T0683,Sign in,4,4,Identity,Access,Phone
+T0684,Wi-Fi,2,3,Accounts,Billing,Portal
+T0685,Payment issue,1,0,Accounts,Billing,Phone
+T0686,Payment issue,3,3,Accounts,Billing,Portal
+T0687,Payment issue,3,2,Accounts,Billing,Phone
+T0688,Payment issue,4,4,Accounts,Billing,Portal
+T0689,Payment issue,2,1,Network,Connectivity,Chat
+T0690,Payment issue,0,2,Accounts,Billing,Portal
+T0691,Wi-Fi,3,5,Network,Connectivity,Phone
+T0692,Sign in,3,3,Identity,Access,Portal
+T0693,Payment issue,1,5,Accounts,Billing,Phone
+T0694,Wi-Fi,1,4,Network,Connectivity,Chat
+T0695,Sign in,3,4,Accounts,Billing,Chat
+T0696,Payment issue,2,2,Accounts,Billing,Portal
+T0697,Wi-Fi,3,4,Network,Connectivity,Phone
+T0698,Sign in,5,1,Identity,Access,Chat
+T0699,Payment issue,5,5,Accounts,Billing,Chat
+T0700,Wi-Fi,3,5,Network,Connectivity,Portal
+T0701,Payment issue,2,1,Accounts,Billing,Portal
+T0702,Wi-Fi,6,3,Identity,Access,Chat
+T0703,Sign in,3,0,Identity,Access,Phone
+T0704,Sign in,4,0,Identity,Access,Phone
+T0705,Sign in,5,0,Identity,Access,Chat
+T0706,Payment issue,4,1,Identity,Access,Phone
+T0707,Wi-Fi,0,4,Network,Connectivity,Phone
+T0708,Payment issue,4,4,Accounts,Billing,Portal
+T0709,Wi-Fi,2,4,Network,Connectivity,Phone
+T0710,Payment issue,3,0,Identity,Access,Chat
+T0711,Sign in,0,0,Accounts,Billing,Chat
+T0712,Sign in,4,5,Identity,Access,Portal
+T0713,Wi-Fi,3,4,Network,Connectivity,Portal
+T0714,Payment issue,0,2,Accounts,Billing,Phone
+T0715,Wi-Fi,7,7,Network,Connectivity,Chat
+T0716,Wi-Fi,1,3,Accounts,Billing,Chat
+T0717,Wi-Fi,1,3,Network,Connectivity,Chat
+T0718,Sign in,5,0,Identity,Access,Phone
+T0719,Sign in,7,1,Identity,Access,Phone
+T0720,Wi-Fi,1,2,Network,Connectivity,Phone
+T0721,Payment issue,4,5,Accounts,Billing,Portal
+T0722,Wi-Fi,2,2,Network,Connectivity,Chat
+T0723,Wi-Fi,0,3,Network,Connectivity,Portal
+T0724,Payment issue,0,2,Accounts,Billing,Portal
+T0725,Sign in,6,2,Identity,Access,Phone
+T0726,Payment issue,1,1,Identity,Billing,Chat
+T0727,Sign in,6,3,Identity,Access,Chat
+T0728,Payment issue,0,2,Accounts,Billing,Chat
+T0729,Wi-Fi,2,3,Network,Connectivity,Portal
+T0730,Payment issue,2,3,Accounts,Billing,Portal
+T0731,Payment issue,1,1,Accounts,Billing,Portal
+T0732,Wi-Fi,2,4,Network,Connectivity,Phone
+T0733,Payment issue,4,2,Accounts,Billing,Portal
+T0734,Payment issue,1,1,Accounts,Billing,Phone
+T0735,Sign in,4,0,Identity,Access,Chat
+T0736,Wi-Fi,3,3,Network,Connectivity,Phone
+T0737,Wi-Fi,2,3,Network,Connectivity,Portal
+T0738,Sign in,0,5,Network,Connectivity,Chat
+T0739,Wi-Fi,3,4,Network,Connectivity,Portal
+T0740,Sign in,3,4,Identity,Access,Phone
+T0741,Sign in,4,3,Accounts,Billing,Portal
+T0742,Wi-Fi,4,5,Network,Connectivity,Portal
+T0743,Payment issue,2,2,Accounts,Billing,Portal
+T0744,Payment issue,0,3,Accounts,Billing,Phone
+T0745,Sign in,3,1,Identity,Access,Chat
+T0746,Wi-Fi,3,3,Network,Connectivity,Portal
+T0747,Payment issue,1,1,Accounts,Billing,Phone
+T0748,Wi-Fi,1,3,Network,Connectivity,Phone
+T0749,Wi-Fi,2,3,Network,Connectivity,Phone
+T0750,Wi-Fi,1,5,Network,Connectivity,Portal
