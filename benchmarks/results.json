@@ -1,0 +1,193 @@
+{
+  "sklearn": "1.8.0",
+  "seed": 42,
+  "datasets": {
+    "Iris": {
+      "rows": 150,
+      "classes": 3,
+      "features": 4,
+      "train": 120,
+      "test": 30,
+      "correct": 25,
+      "accuracy": 0.8333333333333334,
+      "balanced_accuracy": 0.8333333333333334,
+      "macro_f1": 0.8294970161977835,
+      "model": "Nearest centroid",
+      "signals": [
+        "petal_length_cm",
+        "petal_width_cm"
+      ],
+      "exact": {
+        "altered": 0,
+        "flag": "Exact target copy",
+        "screen": 1,
+        "with_field": 0.9666666666666667,
+        "without_field": 0.8333333333333334
+      },
+      "noise05": {
+        "altered": 8,
+        "flag": "Strong signal",
+        "screen": 0.9416666666666668,
+        "with_field": 0.9666666666666667,
+        "without_field": 0.8333333333333334
+      },
+      "noise20": {
+        "altered": 30,
+        "flag": null,
+        "screen": 0.775,
+        "with_field": 0.9,
+        "without_field": 0.8333333333333334
+      },
+      "doubled": {
+        "random": {
+          "test": 60,
+          "matches": 54
+        },
+        "protected": {
+          "test": 60,
+          "matches": 0
+        }
+      },
+      "reference_matches": 30,
+      "sha256": "b6b8efc86732bc48c9fbddba53e2c191fd4f263c0ee98e2b1b7d3543e8d2121d"
+    },
+    "Wine": {
+      "rows": 178,
+      "classes": 3,
+      "features": 13,
+      "train": 142,
+      "test": 36,
+      "correct": 34,
+      "accuracy": 0.9444444444444444,
+      "balanced_accuracy": 0.9523809523809524,
+      "macro_f1": 0.9487179487179488,
+      "model": "Nearest centroid",
+      "signals": [],
+      "exact": {
+        "altered": 0,
+        "flag": "Exact target copy",
+        "screen": 1,
+        "with_field": 0.9444444444444444,
+        "without_field": 0.9444444444444444
+      },
+      "noise05": {
+        "altered": 9,
+        "flag": "Strong signal",
+        "screen": 0.9582555679980093,
+        "with_field": 0.9444444444444444,
+        "without_field": 0.9444444444444444
+      },
+      "noise20": {
+        "altered": 36,
+        "flag": null,
+        "screen": 0.8087594873709095,
+        "with_field": 0.9444444444444444,
+        "without_field": 0.9444444444444444
+      },
+      "doubled": {
+        "random": {
+          "test": 71,
+          "matches": 57
+        },
+        "protected": {
+          "test": 72,
+          "matches": 0
+        }
+      },
+      "reference_matches": 36,
+      "sha256": "221cc035e9fde38f251f3c6f10a99e078554a7a099554edf5f20c43f37903f07"
+    },
+    "Digits": {
+      "rows": 1797,
+      "classes": 10,
+      "features": 61,
+      "train": 1438,
+      "test": 359,
+      "correct": 323,
+      "accuracy": 0.8997214484679665,
+      "balanced_accuracy": 0.8994315744315745,
+      "macro_f1": 0.8995876351366714,
+      "model": "Nearest centroid",
+      "signals": [],
+      "exact": {
+        "altered": 0,
+        "flag": "Exact target copy",
+        "screen": 1,
+        "with_field": 0.9303621169916435,
+        "without_field": 0.8997214484679665
+      },
+      "noise05": {
+        "altered": 90,
+        "flag": "Strong signal",
+        "screen": 0.9478296078674088,
+        "with_field": 0.924791086350975,
+        "without_field": 0.8997214484679665
+      },
+      "noise20": {
+        "altered": 359,
+        "flag": null,
+        "screen": 0.8011615667627388,
+        "with_field": 0.9164345403899722,
+        "without_field": 0.8997214484679665
+      },
+      "doubled": {
+        "random": {
+          "test": 719,
+          "matches": 573
+        },
+        "protected": {
+          "test": 718,
+          "matches": 0
+        }
+      },
+      "reference_matches": 359,
+      "sha256": "c56d5b7a7676cdc722048016db1d35fc3075574de39a9cc283ff509966f943f8"
+    },
+    "Digits 3 vs 8": {
+      "rows": 357,
+      "classes": 2,
+      "features": 54,
+      "train": 285,
+      "test": 72,
+      "correct": 71,
+      "accuracy": 0.9861111111111112,
+      "balanced_accuracy": 0.9864864864864865,
+      "macro_f1": 0.9861084314103801,
+      "model": "Logistic regression",
+      "signals": [],
+      "exact": {
+        "altered": 0,
+        "flag": "Exact target copy",
+        "screen": 1,
+        "with_field": 1,
+        "without_field": 0.9861111111111112
+      },
+      "noise05": {
+        "altered": 18,
+        "flag": "Strong signal",
+        "screen": 0.9438257613087613,
+        "with_field": 1,
+        "without_field": 0.9861111111111112
+      },
+      "noise20": {
+        "altered": 71,
+        "flag": null,
+        "screen": 0.8068148221149108,
+        "with_field": 1,
+        "without_field": 0.9861111111111112
+      },
+      "doubled": {
+        "random": {
+          "test": 143,
+          "matches": 101
+        },
+        "protected": {
+          "test": 142,
+          "matches": 0
+        }
+      },
+      "reference_matches": 72,
+      "sha256": "8dfffc65baca8b921d1b5ce0f4cc4eb283d62f2667d76863e648052174b028ca"
+    }
+  }
+}
