@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LeakLab • Placement experiment</title>
+<style>
+:root{--paper:#f5f7f8;--ink:#18263b;--muted:#59697c;--hair:#dce3e8;--teal:#007961;--navy:#12243a;--mint:#62dfbf;--peach:#ff977d}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;background:var(--paper);color:var(--ink);font-variant-numeric:tabular-nums}
+button,input{font:inherit} button,summary,label{cursor:pointer}button{display:inline-flex;align-items:center;justify-content:center;gap:8px;color:inherit;background:none;border:none;padding:0;font-size:14px;font-weight:600}
+button:hover{color:var(--teal)}
+:focus-visible{outline:3px solid #5682ef;outline-offset:4px}
+svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-linejoin:round;stroke-linecap:round;stroke-width:1.7;flex:none;vertical-align:middle}
+.wrap{width:min(1080px,92%);margin:auto}
+header{background:white;border-bottom:1px solid var(--hair)}
+.flex,nav,.brand,.actions,.tag,.row,.scores,.legend,.key,.feature,.eyebrow,.metric{display:flex;align-items:center}
+nav,.row,.feature,.metric{justify-content:space-between}
+nav{min-height:72px;gap:14px}
+.brand{font-size:23px;letter-spacing:-1px;font-weight:750;gap:9px}
+.brand svg{width:35px;height:35px}
+.actions{gap:22px}
+.outline{background:white;border:1px solid #cbd5dd;padding:9px 15px;border-radius:9px;box-shadow:0 1px 2px #18263b08}
+.outline:hover{border-color:var(--teal)}
+main{padding:38px 0 25px}
+.eyebrow,.tag,.small{font-size:11px;font-weight:700;letter-spacing:1.35px;text-transform:uppercase}
+.eyebrow{gap:10px;color:var(--teal)}
+.eyebrow:before{content:"";width:18px;height:2px;background:currentColor}
+.eyebrow span{color:#647387;letter-spacing:1.1px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(31px,3.55vw,46px);line-height:1.16;letter-spacing:-.046em;margin:10px 0}
+h2{font-size:21px;line-height:1.3;letter-spacing:-.55px}
+h3{font-size:16px;line-height:1.32;letter-spacing:-.2px}
+p{color:var(--muted)}
+.intro{font-size:16px;max-width:830px}
+.grid{display:grid;grid-template-columns:1.08fr 1fr;gap:20px;margin-top:26px}
+.box{border-radius:18px;border:1px solid var(--hair);background:white;padding:26px 28px;box-shadow:0 3px 5px #10223804}
+.dark{background:var(--navy);color:white;border-color:var(--navy);display:flex;flex-direction:column;justify-content:space-between}
+.dark h2{font-size:16px;font-weight:550;color:#e2e9ef;letter-spacing:.05px}
+.tag{letter-spacing:.4px;font-size:12px;text-transform:none;padding:5px 10px;border-radius:7px;gap:6px;background:#3c3540;color:#ffb9a6}
+.tag.safe{background:#194740;color:#8bf2cd}
+.tag svg{width:15px;height:15px}
+.scores{gap:26px;margin:10px 0 18px}
+strong#acc{font-size:clamp(45px,5.7vw,76px);line-height:1.15;letter-spacing:-.055em}
+.aux{padding-left:24px;border-left:1px solid #405267;color:#b9ccdb;font-size:13px;line-height:1.6}
+.aux b{font-weight:550;color:white}
+.matrix{display:grid;grid-template-columns:repeat(20,1fr);gap:5px}
+.cell{background:var(--mint);border-radius:3px;aspect-ratio:1.14/1}
+.cell.miss{background:repeating-linear-gradient(135deg,#ff977d 0px,#ff977d 4px,#ee765d 4px,#ee765d 6px)}
+.legend{margin-top:16px;gap:17px;font-size:13px;color:#d7e1eb}
+.key{gap:7px}.key:before{content:"";display:block;height:10px;width:10px;background:var(--mint);border-radius:2px}.key.err:before{background:var(--peach)}
+.legend small{margin-left:auto;font-size:12px;color:#afc2d4}
+.inputs{padding-bottom:14px}
+.inputs>p,.panel>p{font-size:14px;margin-top:5px}
+#reset{color:var(--teal);font-size:13px;gap:5px}
+#reset svg{height:15px;width:15px}
+#fields{margin-top:13px}
+.feature{padding:13px 0;gap:13px;border-top:1px solid #e7ebef;position:relative}
+.feature:first-child{border-top:none}
+.icon{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;color:#46627c;background:#eff4f8;flex:none}
+.feature .desc{flex:1;line-height:1.36}
+.desc b{font-weight:600;display:block}
+.desc small{display:block;font-size:13px;color:var(--muted);margin-top:2px}
+.feature:last-child .icon{background:#fff1e7;color:#b84b22}
+.feature:last-child small{color:#a74222}
+.feature input{appearance:none;-webkit-appearance:none;width:40px;height:23px;border:0;margin:0;border-radius:20px;background:#b9c4ce;padding:3px;cursor:pointer;flex:none}
+.feature input:checked{background:var(--teal)}
+.feature input:before{content:"";display:block;background:#fff;box-shadow:0 1px 3px #10223833;width:17px;height:17px;border-radius:50%;transition:transform .15s}
+.feature input:checked:before{transform:translateX(17px)}
+.compare{margin-top:20px;display:grid;grid-template-columns:1.15fr 1fr;gap:32px;align-items:center}
+.metric{margin-top:14px;font-size:14px}
+.track{height:9px;background:#edf1f4;border-radius:8px;overflow:hidden;margin-top:5px}
+.track div{height:100%;border-radius:8px;transition:width .22s}
+#withBar{background:#e88262}#withoutBar{background:#0e987f}
+.note{background:#f1f6f6;border-radius:13px;padding:20px}
+.note h3{color:#066855;display:flex;align-items:center;gap:8px}
+.note p{font-size:14px;line-height:1.55;margin-top:7px;color:#334e55}
+#reveal{margin-top:12px;font-weight:650;color:var(--teal);text-align:left}
+details{margin-top:20px}
+details.box{padding:0}
+summary{display:flex;align-items:center;gap:10px;padding:19px 28px;font-weight:600;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary svg:last-child{margin-left:auto}
+details[open] summary svg:last-child{transform:rotate(180deg)}
+.scroll{overflow:auto;max-height:335px;border-top:1px solid var(--hair);border-radius:0 0 17px 17px}
+table{width:100%;border-collapse:collapse;font-size:13px;text-align:left;white-space:nowrap}
+td,th{padding:10px 16px;border-bottom:1px solid #ebeff2}
+th{position:sticky;top:0;background:#f2f5f8}
+tr.diff{background:#fff5eb}
+footer{color:var(--muted);font-size:13px;padding:20px 0 5px}
+dialog{width:min(510px,92%);border:0;box-shadow:0 12px 75px #12243a30;border-radius:18px;padding:28px;color:var(--ink)}
+dialog::backdrop{background:#11243875}
+dialog p{font-size:15px;margin-top:16px}
+dialog b{color:var(--ink)}
+dialog button{padding:5px}
+@media(max-width:870px){.grid,.compare{grid-template-columns:1fr}.wrap{max-width:610px}.compare{gap:22px}.legend{flex-wrap:wrap}.box{padding:22px}.inputs{padding-bottom:10px}.dark{gap:6px}.matrix{gap:4px}.intro{font-size:15px}}
+@media(max-width:520px){nav{min-height:62px}.actions{gap:13px}.actions button{font-size:13px;gap:5px}.actions svg{width:15px}.outline{padding:7px 9px}.brand{font-size:20px;gap:6px}.brand svg{width:30px;height:30px}main{padding-top:26px}.box{padding:18px}.inputs{padding-bottom:6px}.legend{gap:12px}.legend small{display:none}.eyebrow{font-size:10px;letter-spacing:1px;flex-wrap:wrap;gap:5px}.scores{gap:14px;margin:8px 0 12px}.aux{padding-left:14px;font-size:12px}.matrix{gap:3px}.cell{border-radius:2px}.grid,.compare,details{gap:15px;margin-top:16px}.feature{gap:10px}.desc small{font-size:12px}.note{padding:16px}.dark h2{font-size:15px}.tag{font-size:11px;padding:5px 8px}summary{padding:17px}.feature .desc{font-size:14px}h2{font-size:19px}}
+@media(max-width:370px){.actions svg,.icon{display:none}.actions{gap:8px}.scores{gap:8px}.aux{padding-left:8px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><nav class="wrap" aria-label="Report controls">
+<div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#12243a" stroke="none"/><path d="M14 8h8m-7 0v8l-6 10q-1 2 2 2h14q3 0 2-2l-6-10V8" stroke="#fff" stroke-width="2"/><path d="M14 21h8l3 5H11z" fill="#62dfbf" stroke="none"/><circle cx="18" cy="18" r="1.25" fill="#62dfbf" stroke="none"/></svg>LeakLab</div>
+<div class="actions"><button id="method"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/></svg>Method</button>
+<button id="download" class="outline"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Export CSV</button></div>
+</nav></header>
+<main class="wrap">
+<div class="eyebrow">Experiment 01 <span> / &nbsp; Campus placements · Synthetic data</span></div>
+<h1>Can you trust <span id="initial"></span> accuracy?</h1>
+<p class="intro">Predict job offers before interviews begin. One input nearly gives away the outcome. Can you spot it?</p>
+<div class="grid">
+<section class="box dark" aria-label="Test results">
+<div class="row"><h2>Test accuracy</h2><div id="badge" class="tag"></div></div>
+<div class="scores" aria-live="polite"><strong id="acc"></strong>
+<div class="aux"><b id="count"></b> correct<br>F1 score &nbsp;<b id="f1"></b></div></div>
+<div><div class="matrix" id="matrix" aria-hidden="true"></div>
+<div class="legend"><span class="key" id="right"></span><span class="key err" id="wrong"></span><small>1 square = 1 student</small></div></div>
+</section>
+<section class="box inputs">
+<div class="row"><h2>Model inputs</h2><button id="reset"><svg viewBox="0 0 24 24"><path d="M3 5v6h6M4 10a8 8 0 1 1 1 7"/></svg>Reset</button></div>
+<p>Switch features on or off to compare trained models.</p>
+<div id="fields"></div>
+</section>
+</div>
+<section class="box compare">
+<div class="panel"><h2>The cost of looking ahead</h2>
+<p>Same test students. Only the email field changes.</p>
+<div class="metric">With onboarding email <b id="with"></b></div><div class="track"><div id="withBar"></div></div>
+<div class="metric">Without onboarding email <b id="without"></b></div><div class="track"><div id="withoutBar"></div></div>
+</div>
+<div class="note"><h3><svg viewBox="0 0 24 24"><path d="M9 17a7 7 0 1 1 6 0v1H9zM10 21h4"/></svg><span id="takeaway"></span></h3>
+<p id="explain"></p><button id="reveal"></button></div>
+</section>
+<details class="box"><summary><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M10 10v10"/></svg>Inspect predictions <span id="changes"></span><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary>
+<div class="scroll" tabindex="0"><table><thead><tr><th>Student</th><th>CGPA</th><th>Mock score</th><th>Projects</th><th>Email sent</th><th>Actual offer</th><th>With email</th><th>Without email</th></tr></thead><tbody id="rows"></tbody></table></div></details>
+<footer id="footer"></footer>
+</main>
+<dialog id="info" aria-labelledby="infoTitle"><div class="row"><h2 id="infoTitle">How to read this experiment</h2><button id="close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+<p><b>Prediction time.</b> The model predicts who will receive a job offer, using information available before interviews. All records are synthetic. The email field was deliberately generated after the outcome.</p>
+<p><b>Training.</b> Python trained a separate logistic regression for each nonempty selection of inputs. Standardisation uses the training set only. With no inputs, the prediction is the majority training class.</p>
+<p><b>Evaluation.</b> Each model sees the same stratified 80/20 split. Accuracy counts correct predictions. F1 combines precision and recall for students who received an offer. The controls switch between saved results.</p>
+<p><b>Reading the table.</b> Shaded rows change prediction when email is toggled. The CSV contains the test rows, both predictions and your active model's output.</p>
+<p><b>Limitation.</b> The timing rule is known in this example. A high score alone cannot establish leakage. This single split illustrates a concept and does not estimate real placement outcomes.</p>
+</dialog>
+<script type="application/json" id="data">__EXPERIMENT_DATA__</script>
+<script>
+const $=id=>document.getElementById(id);
+const {students,runs,training,seed}=JSON.parse($('data').textContent);
+const pct=v=>(v*100).toFixed(1)+'%';
+const meta=[
+ ['CGPA','Academic record before interviews','M2 9l10-5 10 5-10 5zM6 11v5q6 6 12 0v-5M22 9v7'],
+ ['Mock interview','Practice score out of 100','M6 4h12v16H6zM9 9h6M9 13h3M9 17h5'],
+ ['Completed projects','Portfolio at application time','M3 6h7l2 2h9v12H3zM3 10h18'],
+ ['Onboarding email','Recorded after the hiring decision','M3 5h18v14H3zM3 6l9 7 9-7']
+];
+$('initial').textContent=pct(runs[15].accuracy);
+$('fields').innerHTML=meta.map(([name,help,path],i)=>`<label class="feature"><span class="icon"><svg viewBox="0 0 24 24"><path d="${path}"/></svg></span><span class="desc"><b>${name}</b><small>${help}</small></span><input type="checkbox" role="switch" checked aria-label="${name}" id="field${i}"></label>`).join('');
+const fields=meta.map((_,i)=>$('field'+i));
+const mask=()=>fields.reduce((n,f,i)=>n+(f.checked?1<<i:0),0);
+const yn=x=>x?'Yes':'No';
+function display(){
+ const m=mask(),a=runs[m],on=runs[m|8],off=runs[m&7],leak=!!(m&8);
+ const valid=students.map((s,i)=>a.predictions[i]===s.placed);
+ const correct=valid.filter(Boolean).length;
+ $('acc').textContent=pct(a.accuracy);
+ $('f1').textContent=a.f1.toFixed(3);
+ $('count').textContent=correct+' / '+students.length;
+ $('badge').className=leak?'tag':'tag safe';
+ $('badge').textContent=leak?'Future data included':m?'Pre-interview only':'Majority baseline';
+ $('right').textContent=correct+' correct';
+ $('wrong').textContent=(students.length-correct)+' incorrect';
+ $('matrix').innerHTML=valid.map((ok,i)=>`<div class="cell${ok?'':' miss'}" title="${students[i].student_id} · ${ok?'Correct':'Incorrect'}"></div>`).join('');
+ for(const [key,run] of [['with',on],['without',off]]){
+   $(key).textContent=pct(run.accuracy);
+   $(key+'Bar').style.width=pct(run.accuracy);
+ }
+ const gap=(on.accuracy-off.accuracy)*100;
+ $('takeaway').textContent=Math.abs(gap).toFixed(1)+' percentage points '+(gap<0?'lower':'higher')+' with email';
+ $('explain').textContent=leak?'The email is sent after hiring. Using it to predict an earlier decision leaks the answer into the model.':m?'Now every input was available before interviews. This score better reflects the question we set out to answer.':'With all inputs off, the baseline predicts the most common training outcome for everyone.';
+ $('reveal').textContent=leak?'Remove the email field →':'Add the email field back →';
+ $('changes').textContent='· '+students.filter((s,i)=>on.predictions[i]!==off.predictions[i]).length+' changed';
+ $('rows').innerHTML=students.map((s,i)=>`<tr class="${on.predictions[i]!==off.predictions[i]?'diff':''}">${[s.student_id,s.cgpa.toFixed(2),s.mock_interview,s.project_count,yn(s.onboarding_email),yn(s.placed),yn(on.predictions[i]),yn(off.predictions[i])].map(v=>'<td>'+v+'</td>').join('')}</tr>`).join('');
+ $('footer').textContent=`Synthetic data  ·  ${training} training students  ·  ${students.length} test students  ·  Seed ${seed}  ·  ${m?'Logistic regression':'Majority baseline'}`;
+}
+fields.forEach(f=>f.onchange=display);
+$('reveal').onclick=()=>{fields[3].checked=!fields[3].checked;display()};
+$('reset').onclick=()=>{fields.forEach(f=>f.checked=true);display()};
+$('method').onclick=()=>$('info').showModal();
+$('close').onclick=()=>$('info').close();
+$('download').onclick=()=>{
+ const m=mask(),a=runs[m],on=runs[m|8],off=runs[m&7];
+ const data=[['student_id','cgpa','mock_interview','project_count','onboarding_email','placed','prediction_with_email','prediction_without_email','selected_prediction','selected_fields','seed']];
+ students.forEach((s,i)=>data.push([s.student_id,s.cgpa,s.mock_interview,s.project_count,s.onboarding_email,s.placed,on.predictions[i],off.predictions[i],a.predictions[i],a.features.join('|')||'majority',seed]));
+ const url=URL.createObjectURL(new Blob([data.map(r=>r.join(',')).join('\r\n')],{type:'text/csv'}));
+ const link=document.createElement('a'); link.href=url;link.download='LeakLab-seed-'+seed+'-model-'+m+'.csv';link.click();setTimeout(()=>URL.revokeObjectURL(url),2000);
+};
+display();
+</script></body></html>
