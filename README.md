@@ -2,6 +2,10 @@
 
 **An interactive data leakage lab for students** · ForgeHacks · AI + Education · v0.7
 
+**[Try LeakLab in your browser](https://leaklab-shivang-demo.shimmeringbuffalo16.chatgpt.site/lab)** · [Watch the narrated demo (1:59)](https://vimeo.com/1258029361) · [View the ForgeHacks submission](https://devpost.com/software/leaklab)
+
+[Demo with chapters and transcript](https://leaklab-shivang-demo.shimmeringbuffalo16.chatgpt.site) · [Backup video on Google Drive](https://drive.google.com/file/d/11kQVccbpevTbZOAHaZp0rZQT0IkbKLZT/view?usp=drive_link)
+
 Can an onboarding email help predict a job offer before the interview? In the placement example, that one field gives the model a clue from the future. LeakLab trains twice in your browser and compares the predictions on the same 120 students.
 
 | Synthetic placement example | Correct | Accuracy |
